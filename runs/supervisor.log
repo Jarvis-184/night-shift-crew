@@ -61,3 +61,16 @@ Killed
 2026-12-20 15:22:21.795Z  INFO  shift      sleeping 59s until the next issue
 (node:1061) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
 (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20T22:31:48+07:00  supervisor started for 6.5h
+2026-12-20T22:31:48+07:00  starting the crew
+2026-12-20 15:32:37.526Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:32:37.552Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 15:32:37.727Z  INFO  resume     checkpoint is for #102, which is already done; starting the next issue
+2026-12-20 15:32:37.958Z  INFO  queue      picked #103 Add TypeScript types
+2026-12-20 15:32:38.053Z  INFO  labels     #103 labelled feature, P3
+2026-12-20 15:32:38.056Z  INFO  tirion     #103 skipped, triage says no code change
+2026-12-20 15:32:38.139Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:32:38.191Z  INFO  record     #103 triaged
+2026-12-20 15:32:38.249Z  INFO  shift      sleeping 59s until the next issue
+(node:1041) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)

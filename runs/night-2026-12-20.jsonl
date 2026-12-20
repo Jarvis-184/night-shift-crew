@@ -42,3 +42,12 @@
 {"at":"2026-12-20T15:22:21.743Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T15:22:21.785Z","level":"INFO","scope":"record","message":"#102 triaged","data":{"issueId":102,"status":"triaged"}}
 {"at":"2026-12-20T15:22:21.795Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T15:32:37.526Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:32:37.552Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T15:32:37.727Z","level":"INFO","scope":"resume","message":"checkpoint is for #102, which is already done; starting the next issue","data":{"issueId":102}}
+{"at":"2026-12-20T15:32:37.958Z","level":"INFO","scope":"queue","message":"picked #103 Add TypeScript types","data":{"issueId":103}}
+{"at":"2026-12-20T15:32:38.053Z","level":"INFO","scope":"labels","message":"#103 labelled feature, P3","data":{"issueId":103,"labels":["feature","P3"]}}
+{"at":"2026-12-20T15:32:38.056Z","level":"INFO","scope":"tirion","message":"#103 skipped, triage says no code change","data":{"issueId":103}}
+{"at":"2026-12-20T15:32:38.139Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:32:38.191Z","level":"INFO","scope":"record","message":"#103 triaged","data":{"issueId":103,"status":"triaged"}}
+{"at":"2026-12-20T15:32:38.249Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
