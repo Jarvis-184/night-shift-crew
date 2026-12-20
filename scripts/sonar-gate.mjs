@@ -29,8 +29,10 @@ try {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const body = await response.json();
   writeFileSync(out, `${JSON.stringify({ ...body, measuredAt: new Date().toISOString(), projectKey: key }, null, 2)}\n`);
-  console.log(`gate: ${body.projectStatus?.status}`);
+  const status = String(body.projectStatus?.status ?? "UNKNOWN").replace(/[^A-Za-z]/g, "").slice(0, 16);
+  console.log(`gate: ${status}`);
 } catch (cause) {
   writeFileSync(out, `${JSON.stringify({ status: "UNKNOWN", measuredAt: new Date().toISOString(), reason: cause.message }, null, 2)}\n`);
-  console.log(`could not read the gate: ${cause.message}`);
+  const reason = String(cause.message).replace(/[\r\n]+/g, " ").slice(0, 200);
+  console.log(`could not read the gate: ${reason}`);
 }

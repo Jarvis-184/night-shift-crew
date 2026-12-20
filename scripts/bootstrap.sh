@@ -7,13 +7,13 @@ echo "1/4 Node"
 node --version
 
 echo "2/4 Omega packages"
-npm install --no-audit --no-fund
+npm install --no-audit --no-fund --ignore-scripts
 
 echo "3/4 Tirion (Sonar's coding agent, signed installer)"
 if command -v tirion >/dev/null 2>&1; then
   echo "   tirion already installed: $(tirion --version)"
 else
-  curl -fsSL https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh | sh -s -- --no-app --no-shell-update --quit-app
+  curl -fsSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/tirioncode/tirion/main/install.sh | sh -s -- --no-app --no-shell-update --quit-app
 fi
 
 echo "4/4 A free local model for Tirion and for the agents (optional)"

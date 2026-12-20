@@ -24,10 +24,11 @@ const readIssues = () => readJson(PATHS.issues, []);
 export function parseTriage(value) {
   if (value && typeof value === "object") return value;
   if (typeof value !== "string") return {};
-  const match = /\{[\s\S]*\}/.exec(value);
-  if (!match) return {};
+  const start = value.indexOf("{");
+  const end = value.lastIndexOf("}");
+  if (start < 0 || end <= start) return {};
   try {
-    return JSON.parse(match[0]);
+    return JSON.parse(value.slice(start, end + 1));
   } catch {
     return {};
   }
@@ -133,7 +134,14 @@ export const tirionFix = tool({
     const run = spawnSync(config.tirionBin, args, {
       encoding: "utf8",
       timeout: config.tirionTimeoutMs,
-      env: { ...process.env, HOME: process.env.HOME ?? "/root" },
+      // A fixed environment for the child: no inherited PATH, so what Tirion runs
+      // cannot be redirected by a modified PATH.
+      env: {
+        HOME: process.env.HOME ?? "/tmp",
+        PATH: "/usr/local/bin:/usr/bin:/bin",
+        TERM: "dumb",
+        ...(process.env.TIRION_MODEL_PROFILE ? { TIRION_MODEL_PROFILE: process.env.TIRION_MODEL_PROFILE } : {})
+      },
       maxBuffer: 20 * 1024 * 1024
     });
     const seconds = Math.round((Date.now() - started) / 1000);
@@ -141,7 +149,11 @@ export const tirionFix = tool({
     const changed = patch
       .split("\n")
       .filter((line) => line.startsWith("+++ ") || line.startsWith("--- "))
-      .map((line) => line.replace(/^(---|\+\+\+) /, "").replace(/\t.*$/, ""))
+      .map((line) => {
+        const rest = line.slice(4);
+        const tab = rest.indexOf("\t");
+        return tab === -1 ? rest : rest.slice(0, tab);
+      })
       .filter((path) => !path.startsWith("/dev/null"));
     mkdirSync(PATHS.runs, { recursive: true });
     writeFileSync(join(PATHS.runs, `tirion-${issueId}.log`), `${run.stdout ?? ""}\n${run.stderr ?? ""}`);
