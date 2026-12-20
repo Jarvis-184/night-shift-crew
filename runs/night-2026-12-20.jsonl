@@ -268,3 +268,22 @@
 {"at":"2026-12-20T18:08:02.014Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T18:08:02.028Z","level":"INFO","scope":"record","message":"#129 triaged","data":{"issueId":129,"status":"triaged"}}
 {"at":"2026-12-20T18:08:02.035Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T18:09:01.498Z","level":"INFO","scope":"queue","message":"picked #130 Feature: keep the extension","data":{"issueId":130}}
+{"at":"2026-12-20T18:09:01.536Z","level":"INFO","scope":"labels","message":"#130 labelled feature, P3","data":{"issueId":130,"labels":["feature","P3"]}}
+{"at":"2026-12-20T18:09:01.546Z","level":"INFO","scope":"tirion","message":"#130 skipped, triage says no code change","data":{"issueId":130}}
+{"at":"2026-12-20T18:09:01.561Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T18:09:01.572Z","level":"INFO","scope":"record","message":"#130 triaged","data":{"issueId":130,"status":"triaged"}}
+{"at":"2026-12-20T18:09:01.578Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T18:18:26.393Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T18:18:26.436Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T18:18:26.571Z","level":"INFO","scope":"queue","message":"picked #131 slugify returns undefined for numbers","data":{"issueId":131}}
+{"at":"2026-12-20T18:18:26.650Z","level":"INFO","scope":"labels","message":"#131 labelled bug, P2, fix:simple","data":{"issueId":131,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T18:18:29.103Z","level":"INFO","scope":"tirion","message":"#131 handing the fix to Tirion (local-small)","data":{"issueId":131}}
+{"at":"2026-12-20T18:28:43.985Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T18:28:44.025Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T18:28:44.142Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T18:28:44.153Z","level":"WARN","scope":"tirion","message":"#131 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":131,"attempts":1}}
+{"at":"2026-12-20T18:28:44.426Z","level":"WARN","scope":"tests","message":"#131 1 test(s) still failing","data":{"issueId":131,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T18:28:44.495Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T18:28:44.536Z","level":"INFO","scope":"record","message":"#131 triaged","data":{"issueId":131,"status":"triaged"}}
+{"at":"2026-12-20T18:28:44.549Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
