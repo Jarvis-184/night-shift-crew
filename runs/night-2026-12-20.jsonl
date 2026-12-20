@@ -336,3 +336,31 @@
 {"at":"2026-12-20T19:10:04.929Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T19:10:04.942Z","level":"INFO","scope":"record","message":"#137 triaged","data":{"issueId":137,"status":"triaged"}}
 {"at":"2026-12-20T19:10:04.949Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T19:11:04.403Z","level":"INFO","scope":"queue","message":"picked #138 Security: unbounded input length","data":{"issueId":138}}
+{"at":"2026-12-20T19:11:04.413Z","level":"INFO","scope":"labels","message":"#138 labelled security, P1","data":{"issueId":138,"labels":["security","P1"]}}
+{"at":"2026-12-20T19:11:04.415Z","level":"INFO","scope":"tirion","message":"#138 skipped, triage says no code change","data":{"issueId":138}}
+{"at":"2026-12-20T19:11:04.421Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:11:04.431Z","level":"INFO","scope":"record","message":"#138 triaged","data":{"issueId":138,"status":"triaged"}}
+{"at":"2026-12-20T19:11:04.436Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:20:27.562Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T19:20:27.614Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T19:20:27.777Z","level":"INFO","scope":"queue","message":"picked #139 Duplicate: numbers disappear","data":{"issueId":139}}
+{"at":"2026-12-20T19:20:27.869Z","level":"INFO","scope":"labels","message":"#139 labelled question, P3","data":{"issueId":139,"labels":["question","P3"]}}
+{"at":"2026-12-20T19:20:27.873Z","level":"INFO","scope":"tirion","message":"#139 skipped, triage says no code change","data":{"issueId":139}}
+{"at":"2026-12-20T19:20:27.975Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:20:27.986Z","level":"INFO","scope":"record","message":"#139 triaged","data":{"issueId":139,"status":"triaged"}}
+{"at":"2026-12-20T19:20:27.992Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:21:27.630Z","level":"INFO","scope":"queue","message":"picked #140 Question: how to slug non-latin scripts?","data":{"issueId":140}}
+{"at":"2026-12-20T19:21:27.639Z","level":"INFO","scope":"labels","message":"#140 labelled question, P3","data":{"issueId":140,"labels":["question","P3"]}}
+{"at":"2026-12-20T19:21:27.641Z","level":"INFO","scope":"tirion","message":"#140 skipped, triage says no code change","data":{"issueId":140}}
+{"at":"2026-12-20T19:21:27.646Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:21:27.655Z","level":"INFO","scope":"record","message":"#140 triaged","data":{"issueId":140,"status":"triaged"}}
+{"at":"2026-12-20T19:21:27.660Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:30:48.875Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T19:30:48.921Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T19:30:49.093Z","level":"INFO","scope":"queue","message":"picked #141 slugify does not collapse repeated dashes","data":{"issueId":141}}
+{"at":"2026-12-20T19:30:49.184Z","level":"INFO","scope":"labels","message":"#141 labelled bug, P2, duplicate:113","data":{"issueId":141,"labels":["bug","P2","duplicate:113"]}}
+{"at":"2026-12-20T19:30:49.187Z","level":"INFO","scope":"tirion","message":"#141 skipped, triage says no code change","data":{"issueId":141}}
+{"at":"2026-12-20T19:30:49.273Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:30:49.285Z","level":"INFO","scope":"record","message":"#141 triaged","data":{"issueId":141,"status":"triaged"}}
+{"at":"2026-12-20T19:30:49.299Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}

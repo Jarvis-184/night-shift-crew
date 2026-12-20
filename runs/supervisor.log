@@ -443,3 +443,39 @@ Killed
 2026-12-20 19:10:04.949Z  INFO  shift      sleeping 59s until the next issue
 (node:1041) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
 (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 19:11:04.403Z  INFO  queue      picked #138 Security: unbounded input length
+2026-12-20 19:11:04.413Z  INFO  labels     #138 labelled security, P1
+2026-12-20 19:11:04.415Z  INFO  tirion     #138 skipped, triage says no code change
+2026-12-20 19:11:04.421Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:11:04.431Z  INFO  record     #138 triaged
+2026-12-20 19:11:04.436Z  INFO  shift      sleeping 60s until the next issue
+2026-12-21T02:19:38+07:00  supervisor started for 6.5h
+2026-12-21T02:19:38+07:00  starting the crew
+2026-12-20 19:20:27.562Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 19:20:27.614Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 19:20:27.777Z  INFO  queue      picked #139 Duplicate: numbers disappear
+2026-12-20 19:20:27.869Z  INFO  labels     #139 labelled question, P3
+2026-12-20 19:20:27.873Z  INFO  tirion     #139 skipped, triage says no code change
+2026-12-20 19:20:27.975Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:20:27.986Z  INFO  record     #139 triaged
+2026-12-20 19:20:27.992Z  INFO  shift      sleeping 60s until the next issue
+(node:1042) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 19:21:27.630Z  INFO  queue      picked #140 Question: how to slug non-latin scripts?
+2026-12-20 19:21:27.639Z  INFO  labels     #140 labelled question, P3
+2026-12-20 19:21:27.641Z  INFO  tirion     #140 skipped, triage says no code change
+2026-12-20 19:21:27.646Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:21:27.655Z  INFO  record     #140 triaged
+2026-12-20 19:21:27.660Z  INFO  shift      sleeping 60s until the next issue
+2026-12-21T02:29:59+07:00  supervisor started for 6.5h
+2026-12-21T02:29:59+07:00  starting the crew
+2026-12-20 19:30:48.875Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 19:30:48.921Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 19:30:49.093Z  INFO  queue      picked #141 slugify does not collapse repeated dashes
+2026-12-20 19:30:49.184Z  INFO  labels     #141 labelled bug, P2, duplicate:113
+2026-12-20 19:30:49.187Z  INFO  tirion     #141 skipped, triage says no code change
+2026-12-20 19:30:49.273Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:30:49.285Z  INFO  record     #141 triaged
+2026-12-20 19:30:49.299Z  INFO  shift      sleeping 60s until the next issue
+(node:1045) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
