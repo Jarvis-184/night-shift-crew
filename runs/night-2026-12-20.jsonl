@@ -389,3 +389,26 @@
 {"at":"2026-12-20T19:51:31.043Z","level":"INFO","scope":"queue","message":"picked #145 slugify throws on symbols only","data":{"issueId":145}}
 {"at":"2026-12-20T19:51:31.124Z","level":"INFO","scope":"labels","message":"#145 labelled bug, P2, fix:simple","data":{"issueId":145,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T19:51:34.428Z","level":"INFO","scope":"tirion","message":"#145 handing the fix to Tirion (local-small)","data":{"issueId":145}}
+{"at":"2026-12-20T20:02:00.323Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T20:02:00.374Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T20:02:00.518Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T20:02:00.529Z","level":"WARN","scope":"tirion","message":"#145 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":145,"attempts":1}}
+{"at":"2026-12-20T20:02:00.829Z","level":"WARN","scope":"tests","message":"#145 1 test(s) still failing","data":{"issueId":145,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T20:02:00.877Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T20:02:00.914Z","level":"INFO","scope":"record","message":"#145 triaged","data":{"issueId":145,"status":"triaged"}}
+{"at":"2026-12-20T20:02:00.923Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T20:03:00.397Z","level":"INFO","scope":"queue","message":"picked #146 Question: is there a TypeScript definition?","data":{"issueId":146}}
+{"at":"2026-12-20T20:03:00.528Z","level":"INFO","scope":"labels","message":"#146 labelled question, P3","data":{"issueId":146,"labels":["question","P3"]}}
+{"at":"2026-12-20T20:03:00.541Z","level":"INFO","scope":"tirion","message":"#146 skipped, triage says no code change","data":{"issueId":146}}
+{"at":"2026-12-20T20:03:00.553Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T20:03:00.571Z","level":"INFO","scope":"record","message":"#146 triaged","data":{"issueId":146,"status":"triaged"}}
+{"at":"2026-12-20T20:03:00.580Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T20:12:21.445Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T20:12:21.484Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T20:12:21.643Z","level":"INFO","scope":"resume","message":"checkpoint is for #145, which is already done; starting the next issue","data":{"issueId":145}}
+{"at":"2026-12-20T20:12:21.872Z","level":"INFO","scope":"queue","message":"picked #147 Feature: max length option","data":{"issueId":147}}
+{"at":"2026-12-20T20:12:21.966Z","level":"INFO","scope":"labels","message":"#147 labelled feature, P3, duplicate:118","data":{"issueId":147,"labels":["feature","P3","duplicate:118"]}}
+{"at":"2026-12-20T20:12:21.971Z","level":"INFO","scope":"tirion","message":"#147 skipped, triage says no code change","data":{"issueId":147}}
+{"at":"2026-12-20T20:12:22.050Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T20:12:22.064Z","level":"INFO","scope":"record","message":"#147 triaged","data":{"issueId":147,"status":"triaged"}}
+{"at":"2026-12-20T20:12:22.073Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
