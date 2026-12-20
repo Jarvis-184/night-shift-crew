@@ -29,3 +29,8 @@
 2026-12-20 15:11:44.325Z  INFO  gate       SonarQube quality gate: OK
 2026-12-20 15:11:44.382Z  INFO  record     #101 triaged
 2026-12-20 15:11:44.396Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 15:12:17.929Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:12:17.932Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 15:12:17.958Z  INFO  queue      picked #102 README example is wrong
+2026-12-20 15:12:18.011Z  INFO  labels     #102 labelled bug, P2, fix:simple
+2026-12-20 15:12:18.341Z  INFO  tirion     #102 handing the fix to Tirion (local-small)
