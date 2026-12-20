@@ -110,3 +110,29 @@
 {"at":"2026-12-20T16:24:24.928Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T16:24:24.966Z","level":"INFO","scope":"record","message":"#110 triaged","data":{"issueId":110,"status":"triaged"}}
 {"at":"2026-12-20T16:24:24.975Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T16:25:24.444Z","level":"INFO","scope":"queue","message":"picked #111 Package does not work on Node 18","data":{"issueId":111}}
+{"at":"2026-12-20T16:25:24.458Z","level":"INFO","scope":"labels","message":"#111 labelled bug, P2","data":{"issueId":111,"labels":["bug","P2"]}}
+{"at":"2026-12-20T16:25:24.465Z","level":"INFO","scope":"tirion","message":"#111 skipped, triage says no code change","data":{"issueId":111}}
+{"at":"2026-12-20T16:25:24.474Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:25:24.491Z","level":"INFO","scope":"record","message":"#111 triaged","data":{"issueId":111,"status":"triaged"}}
+{"at":"2026-12-20T16:25:24.502Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T16:34:46.595Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:34:46.644Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:34:46.883Z","level":"INFO","scope":"resume","message":"checkpoint is for #110, which is already done; starting the next issue","data":{"issueId":110}}
+{"at":"2026-12-20T16:34:47.091Z","level":"INFO","scope":"queue","message":"picked #112 Add a changelog","data":{"issueId":112}}
+{"at":"2026-12-20T16:34:47.161Z","level":"INFO","scope":"labels","message":"#112 labelled feature, P3","data":{"issueId":112,"labels":["feature","P3"]}}
+{"at":"2026-12-20T16:34:47.165Z","level":"INFO","scope":"tirion","message":"#112 skipped, triage says no code change","data":{"issueId":112}}
+{"at":"2026-12-20T16:34:47.233Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:34:47.243Z","level":"INFO","scope":"record","message":"#112 triaged","data":{"issueId":112,"status":"triaged"}}
+{"at":"2026-12-20T16:34:47.249Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T16:35:46.658Z","level":"INFO","scope":"queue","message":"picked #113 slugify should collapse repeated dashes","data":{"issueId":113}}
+{"at":"2026-12-20T16:35:46.669Z","level":"INFO","scope":"labels","message":"#113 labelled bug, P2, fix:simple","data":{"issueId":113,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T16:35:47.767Z","level":"INFO","scope":"tirion","message":"#113 handing the fix to Tirion (local-small)","data":{"issueId":113}}
+{"at":"2026-12-20T16:45:14.219Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:45:14.263Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:45:14.411Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T16:45:14.422Z","level":"WARN","scope":"tirion","message":"#113 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":113,"attempts":1}}
+{"at":"2026-12-20T16:45:14.736Z","level":"WARN","scope":"tests","message":"#113 1 test(s) still failing","data":{"issueId":113,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T16:45:14.782Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:45:14.822Z","level":"INFO","scope":"record","message":"#113 triaged","data":{"issueId":113,"status":"triaged"}}
+{"at":"2026-12-20T16:45:14.832Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
