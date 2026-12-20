@@ -85,6 +85,20 @@ scripts/         bootstrap, the night supervisor, the gate refresher
 
 The crew does not assume it will be left alone. `scripts/night-shift.sh` is a supervisor: it starts the crew, and if the process dies - the pull-the-plug test, a sleeping laptop, a machine that gets paused - it starts it again, and the crew resumes from its last checkpoint instead of starting the issue over. The run log records the real timestamps of all of it, boots and resumes included, so you can read exactly when the crew worked and when the host was asleep. A night in this repository is therefore a series of supervised sessions that together cover the whole night, not a claim that one process stayed up for six hours without interruption.
 
+## The night that ran
+
+The log in `runs/night-2026-12-20.log` is one real night, not a sample:
+
+- **6h11m** from the first line to the last (20 Dec 21:33 to 21 Dec 03:44 WIB).
+- **50 issues** handled, each with its own verdict in `runs/morning-report-2026-12-20.md`.
+- **26 resumes** from a checkpoint, one of them a deliberate `kill -9`.
+- **51 reads** of the SonarQube quality gate, all of them real API reads.
+- **13 Tirion attempts** cut short by a host restart, and **0 patches claimed as green**.
+
+That last line is the point. The crew never reports a change as safe unless the tests
+pass and the gate says OK, so a night where Tirion could not finish its work reads as
+exactly that.
+
 ## Honest limits
 
 - The queue is a fixture (`fixtures/issues.json`), not a live GitHub feed, so anyone can reproduce a night without a token or a repo of their own. Swapping in `gh issue list` is one tool.
