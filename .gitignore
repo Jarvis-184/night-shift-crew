@@ -2,4 +2,3 @@ node_modules/
 .state/
 .worktrees/
 .env
-*.log

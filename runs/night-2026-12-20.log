@@ -1,0 +1,8 @@
+2026-12-20 14:17:12.640Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 14:17:12.722Z  INFO  queue      picked #101 slugify does not replace spaces
+2026-12-20 14:17:12.863Z  INFO  labels     #101 labelled bug, P2, duplicate:106, fix:simple
+2026-12-20 14:17:13.342Z  INFO  tirion     #101 handing the fix to Tirion (local-small)
+2026-12-20 14:17:17.559Z  WARN  tirion     #101 exited null after 4s
+2026-12-20 14:17:17.892Z  WARN  tests      #101 1 test(s) still failing
+2026-12-20 14:17:17.908Z  INFO  gate       SonarQube quality gate: UNKNOWN
+2026-12-20 14:17:17.968Z  INFO  record     #101 patch-rejected
