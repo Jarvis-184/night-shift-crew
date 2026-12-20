@@ -36,7 +36,7 @@ The crew does that queue at night:
 | Works on its own for 6+ hours, with a log | `sh scripts/night-shift.sh 6.5` runs a whole night; every step is timestamped into `runs/night-<date>.log` and `runs/night-<date>.jsonl`. |
 | Pull-the-plug test | A checkpoint is written after every step. Kill the process mid-fix, start it again, and `runOneIssue()` resumes from the last finished step instead of starting the issue over. `docs/pull-the-plug.md` has the transcript. |
 | SonarQube gate on main | The repo is imported into SonarQube Cloud; `scripts/sonar-gate.mjs` refreshes `reports/sonar-gate.json` from the public project, and the gatekeeper reads it before any patch is called green. |
-| Demo video | `docs/demo.mp4` (3 minutes): Tirion building, the crew working, and the pull-the-plug test. |
+| Demo video | `docs/demo.mp4` (2m45s, English narration): Tirion at work, the crew working, the pull-the-plug test and the morning report. `docs/demo-timeline.json` is the timeline it was rendered from. |
 
 ## Run it
 

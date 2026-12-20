@@ -91,7 +91,11 @@ const copyShop = (issueId) => {
 };
 
 const diffDirs = (a, b) => {
-  const run = spawnSync("diff", ["-ru", "--exclude=.issues", "--exclude=node_modules", a, b], { encoding: "utf8", timeout: 30_000 });
+  const run = spawnSync("/usr/bin/diff", ["-ru", "--exclude=.issues", "--exclude=node_modules", a, b], {
+    encoding: "utf8",
+    timeout: 30_000,
+    env: { PATH: "/usr/bin:/bin", LANG: "C" }
+  });
   return run.stdout ?? "";
 };
 
