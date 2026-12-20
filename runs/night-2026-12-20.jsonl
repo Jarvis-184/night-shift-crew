@@ -213,3 +213,35 @@
 {"at":"2026-12-20T17:28:27.200Z","level":"INFO","scope":"queue","message":"picked #123 slugify does not strip punctuation","data":{"issueId":123}}
 {"at":"2026-12-20T17:28:27.209Z","level":"INFO","scope":"labels","message":"#123 labelled bug, P2, fix:simple","data":{"issueId":123,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T17:28:28.414Z","level":"INFO","scope":"tirion","message":"#123 handing the fix to Tirion (local-small)","data":{"issueId":123}}
+{"at":"2026-12-20T17:28:34.306Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T17:28:34.323Z","level":"WARN","scope":"tirion","message":"#123 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":123,"attempts":1}}
+{"at":"2026-12-20T17:28:34.574Z","level":"WARN","scope":"tests","message":"#123 1 test(s) still failing","data":{"issueId":123,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T17:28:34.587Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:28:34.624Z","level":"INFO","scope":"record","message":"#123 triaged","data":{"issueId":123,"status":"triaged"}}
+{"at":"2026-12-20T17:28:34.639Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T17:28:36.119Z","level":"INFO","scope":"queue","message":"picked #124 Support for custom separator","data":{"issueId":124}}
+{"at":"2026-12-20T17:28:36.139Z","level":"INFO","scope":"labels","message":"#124 labelled feature, P3","data":{"issueId":124,"labels":["feature","P3"]}}
+{"at":"2026-12-20T17:28:36.147Z","level":"INFO","scope":"tirion","message":"#124 skipped, triage says no code change","data":{"issueId":124}}
+{"at":"2026-12-20T17:28:36.163Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:28:36.190Z","level":"INFO","scope":"record","message":"#124 triaged","data":{"issueId":124,"status":"triaged"}}
+{"at":"2026-12-20T17:28:36.217Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T17:36:56.048Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T17:36:56.093Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T17:36:56.268Z","level":"INFO","scope":"resume","message":"checkpoint is for #123, which is already done; starting the next issue","data":{"issueId":123}}
+{"at":"2026-12-20T17:36:56.505Z","level":"INFO","scope":"queue","message":"picked #125 Docs: add a migration note from v0.2","data":{"issueId":125}}
+{"at":"2026-12-20T17:36:56.589Z","level":"INFO","scope":"labels","message":"#125 labelled docs, P3","data":{"issueId":125,"labels":["docs","P3"]}}
+{"at":"2026-12-20T17:36:56.594Z","level":"INFO","scope":"tirion","message":"#125 skipped, triage says no code change","data":{"issueId":125}}
+{"at":"2026-12-20T17:36:56.674Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:36:56.686Z","level":"INFO","scope":"record","message":"#125 triaged","data":{"issueId":125,"status":"triaged"}}
+{"at":"2026-12-20T17:36:56.692Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T17:37:56.110Z","level":"INFO","scope":"queue","message":"picked #126 Question: is this maintained?","data":{"issueId":126}}
+{"at":"2026-12-20T17:37:56.119Z","level":"INFO","scope":"labels","message":"#126 labelled question, P3","data":{"issueId":126,"labels":["question","P3"]}}
+{"at":"2026-12-20T17:37:56.121Z","level":"INFO","scope":"tirion","message":"#126 skipped, triage says no code change","data":{"issueId":126}}
+{"at":"2026-12-20T17:37:56.126Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:37:56.136Z","level":"INFO","scope":"record","message":"#126 triaged","data":{"issueId":126,"status":"triaged"}}
+{"at":"2026-12-20T17:37:56.143Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T17:47:20.306Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T17:47:20.358Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T17:47:20.546Z","level":"INFO","scope":"queue","message":"picked #127 slugify does not lowercase unicode","data":{"issueId":127}}
+{"at":"2026-12-20T17:47:20.643Z","level":"INFO","scope":"labels","message":"#127 labelled bug, P2, fix:simple","data":{"issueId":127,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T17:47:22.353Z","level":"INFO","scope":"tirion","message":"#127 handing the fix to Tirion (local-small)","data":{"issueId":127}}
