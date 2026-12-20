@@ -31,7 +31,7 @@ The crew does that queue at night:
 
 | Requirement | Where it lives |
 | --- | --- |
-| Built with Tirion | Tirion runs as the crew's coding worker: every fix attempt is a real `tirion --prompt` call in a scratch copy of the repo (see `src/tools.mjs`), and the demo shows a real session. Tirion was also used to write parts of this project. |
+| Built with Tirion | Tirion runs as the crew's coding worker: every fix attempt is a real `tirion --prompt` call in a scratch copy of the repo (`src/tools.mjs`), and the demo shows a real session. On this machine the local model was too small to drive Tirion's edit tool, which the run log and the demo both say plainly. |
 | Runs on Omega | `src/workflow.mjs` builds the per-issue workflow with `defineWorkflow` + `AgentWorkflowRunner`; `src/tools.mjs` holds the tools; `src/agents.mjs` the agent specs. |
 | Works on its own for 6+ hours, with a log | `sh scripts/night-shift.sh 6.5` runs a whole night; every step is timestamped into `runs/night-<date>.log` and `runs/night-<date>.jsonl`. |
 | Pull-the-plug test | A checkpoint is written after every step. Kill the process mid-fix, start it again, and `runOneIssue()` resumes from the last finished step instead of starting the issue over. `docs/pull-the-plug.md` has the transcript. |
