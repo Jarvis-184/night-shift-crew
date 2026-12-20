@@ -313,3 +313,26 @@
 2026-12-20 18:49:22.057Z  INFO  queue      picked #135 slugify keeps trailing spaces as dashes
 2026-12-20 18:49:22.143Z  INFO  labels     #135 labelled bug, P2, fix:simple
 2026-12-20 18:49:24.531Z  INFO  tirion     #135 handing the fix to Tirion (local-small)
+2026-12-20 18:59:45.406Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 18:59:45.460Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 18:59:45.600Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 18:59:45.610Z  WARN  tirion     #135 an earlier attempt was interrupted, leaving it for a human
+2026-12-20 18:59:45.902Z  WARN  tests      #135 1 test(s) still failing
+2026-12-20 18:59:45.955Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 18:59:45.996Z  INFO  record     #135 triaged
+2026-12-20 18:59:46.006Z  INFO  shift      sleeping 59s until the next issue
+2026-12-20 19:00:45.490Z  INFO  queue      picked #136 Add a benchmark
+2026-12-20 19:00:45.588Z  INFO  labels     #136 labelled feature, P3
+2026-12-20 19:00:45.593Z  INFO  tirion     #136 skipped, triage says no code change
+2026-12-20 19:00:45.599Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:00:45.610Z  INFO  record     #136 triaged
+2026-12-20 19:00:45.615Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 19:10:04.335Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 19:10:04.376Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 19:10:04.533Z  INFO  resume     checkpoint is for #135, which is already done; starting the next issue
+2026-12-20 19:10:04.753Z  INFO  queue      picked #137 Test coverage badge is missing
+2026-12-20 19:10:04.847Z  INFO  labels     #137 labelled bug, P2
+2026-12-20 19:10:04.851Z  INFO  tirion     #137 skipped, triage says no code change
+2026-12-20 19:10:04.929Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:10:04.942Z  INFO  record     #137 triaged
+2026-12-20 19:10:04.949Z  INFO  shift      sleeping 59s until the next issue

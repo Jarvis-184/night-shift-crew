@@ -313,3 +313,26 @@
 {"at":"2026-12-20T18:49:22.057Z","level":"INFO","scope":"queue","message":"picked #135 slugify keeps trailing spaces as dashes","data":{"issueId":135}}
 {"at":"2026-12-20T18:49:22.143Z","level":"INFO","scope":"labels","message":"#135 labelled bug, P2, fix:simple","data":{"issueId":135,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T18:49:24.531Z","level":"INFO","scope":"tirion","message":"#135 handing the fix to Tirion (local-small)","data":{"issueId":135}}
+{"at":"2026-12-20T18:59:45.406Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T18:59:45.460Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T18:59:45.600Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T18:59:45.610Z","level":"WARN","scope":"tirion","message":"#135 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":135,"attempts":1}}
+{"at":"2026-12-20T18:59:45.902Z","level":"WARN","scope":"tests","message":"#135 1 test(s) still failing","data":{"issueId":135,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T18:59:45.955Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T18:59:45.996Z","level":"INFO","scope":"record","message":"#135 triaged","data":{"issueId":135,"status":"triaged"}}
+{"at":"2026-12-20T18:59:46.006Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T19:00:45.490Z","level":"INFO","scope":"queue","message":"picked #136 Add a benchmark","data":{"issueId":136}}
+{"at":"2026-12-20T19:00:45.588Z","level":"INFO","scope":"labels","message":"#136 labelled feature, P3","data":{"issueId":136,"labels":["feature","P3"]}}
+{"at":"2026-12-20T19:00:45.593Z","level":"INFO","scope":"tirion","message":"#136 skipped, triage says no code change","data":{"issueId":136}}
+{"at":"2026-12-20T19:00:45.599Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:00:45.610Z","level":"INFO","scope":"record","message":"#136 triaged","data":{"issueId":136,"status":"triaged"}}
+{"at":"2026-12-20T19:00:45.615Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:10:04.335Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T19:10:04.376Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T19:10:04.533Z","level":"INFO","scope":"resume","message":"checkpoint is for #135, which is already done; starting the next issue","data":{"issueId":135}}
+{"at":"2026-12-20T19:10:04.753Z","level":"INFO","scope":"queue","message":"picked #137 Test coverage badge is missing","data":{"issueId":137}}
+{"at":"2026-12-20T19:10:04.847Z","level":"INFO","scope":"labels","message":"#137 labelled bug, P2","data":{"issueId":137,"labels":["bug","P2"]}}
+{"at":"2026-12-20T19:10:04.851Z","level":"INFO","scope":"tirion","message":"#137 skipped, triage says no code change","data":{"issueId":137}}
+{"at":"2026-12-20T19:10:04.929Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:10:04.942Z","level":"INFO","scope":"record","message":"#137 triaged","data":{"issueId":137,"status":"triaged"}}
+{"at":"2026-12-20T19:10:04.949Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
