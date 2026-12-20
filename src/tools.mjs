@@ -106,15 +106,15 @@ export const tirionFix = tool({
       return { issueId, attempted: false, reason: "triage says this needs a human, not a patch" };
     }
     const worktree = copyShop(issueId);
+    // The prompt is deliberately small and concrete: the model behind Tirion may be
+    // a tiny local one, and a short, unambiguous edit request is what it can act on.
     const prompt = [
-      `You are fixing a bug in the tiny-slug library in this directory.`,
+      `Fix a bug in src/slugify.mjs in this directory.`,
       `Issue #${issueId}: ${title}`,
-      ``,
       body,
       ``,
-      `Change the smallest amount of code that makes the behaviour match the issue.`,
-      `Only edit files under src/. Do not edit anything under test/.`,
-      `When you are done, stop.`
+      `Use your edit tool to change the code in src/slugify.mjs so the reported behaviour is correct.`,
+      `Do not edit anything under test/. Do not explain. Make the edit, then stop.`
     ].join("\n");
 
     const args = ["--prompt", prompt, "--cd", worktree, "--access", "workspace", "--mode", "build"];
