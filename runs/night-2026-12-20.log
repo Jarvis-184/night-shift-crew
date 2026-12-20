@@ -431,3 +431,19 @@
 2026-12-20 20:33:06.014Z  INFO  gate       SonarQube quality gate: OK
 2026-12-20 20:33:06.051Z  INFO  record     #149 triaged
 2026-12-20 20:33:06.063Z  INFO  shift      sleeping 59s until the next issue
+2026-12-20 20:34:05.515Z  INFO  queue      picked #150 Add a GitHub Actions workflow for tests
+2026-12-20 20:34:05.527Z  INFO  labels     #150 labelled feature, P3, duplicate:128
+2026-12-20 20:34:05.531Z  INFO  tirion     #150 skipped, triage says no code change
+2026-12-20 20:34:05.538Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 20:34:05.549Z  INFO  record     #150 triaged
+2026-12-20 20:34:05.555Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 20:43:28.320Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:43:28.371Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 20:43:28.478Z  INFO  shift      queue is empty, idling until the shift ends
+2026-12-20 20:43:28.479Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 20:44:20.703Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:44:20.725Z  WARN  report     the report writer could not run (Agent contract blocked:
+$.model: No provider is registered for model 'scripted-report'. Register a provider matching the agent's model id: providers: [model] for createOmega/runAgent, or registry.register(model) on a ProviderRegistry for createAgentContract/OmegaRuntime. runAgent's providerFromModel is consulted only for vendor:model ids when no providers are given.); writing the report from the facts
+2026-12-20 20:44:20.726Z  INFO  report     morning report written to /workspace/nightshift/runs/morning-report-2026-12-20.md
+2026-12-20 20:44:30.981Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:44:31.015Z  INFO  report     morning report written to /workspace/nightshift/runs/morning-report-2026-12-20.md

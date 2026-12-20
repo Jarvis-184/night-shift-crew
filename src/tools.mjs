@@ -226,11 +226,19 @@ export const recordOutcome = tool({
       title,
       at: nowIso(),
       triage: parseTriage(triage),
-      fix: fix ? { attempted: fix.attempted, exitCode: fix.exitCode, changedFiles: fix.changedFiles ?? [], seconds: fix.seconds ?? 0 } : null,
+      fix: fix
+        ? { attempted: fix.attempted, interrupted: fix.interrupted ?? false, exitCode: fix.exitCode, changedFiles: fix.changedFiles ?? [], seconds: fix.seconds ?? 0 }
+        : null,
       tests: tests ? { passed: tests.passed, failed: tests.failed ?? [] } : null,
       gate: gate?.status ?? "UNKNOWN",
       verdict,
-      status: fix?.attempted && tests?.passed && gate?.status === "OK" ? "ready-for-review" : fix?.attempted ? "patch-rejected" : "triaged"
+      status: fix?.attempted && tests?.passed && gate?.status === "OK"
+        ? "ready-for-review"
+        : fix?.attempted
+          ? "patch-rejected"
+          : fix?.interrupted
+            ? "patch-interrupted"
+            : "triaged"
     };
     updateState((s) => ({
       ...s,

@@ -103,7 +103,9 @@ const verdictTurn = (request) => {
   }
   const { issueId, title, triage, fix, gate } = data;
   const fixed = Boolean(fix?.attempted) && Boolean(gate?.passed);
-  const line = fixed
+  const line = fix?.interrupted
+    ? `#${issueId} "${title}" - Tirion's attempt was cut short by a restart; left for you.`
+    : fixed
     ? `#${issueId} "${title}" - Tirion's patch passes the tests and the gate; ready for review.`
     : fix?.attempted
       ? `#${issueId} "${title}" - Tirion tried a patch but the ${gate?.passed ? "gate" : "tests"} did not pass; left for you.`

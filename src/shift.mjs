@@ -59,6 +59,7 @@ async function writeMorningReport(hours) {
   const outcomes = Object.values(state.outcomes ?? {});
   const ready = outcomes.filter((o) => o.status === "ready-for-review");
   const rejected = outcomes.filter((o) => o.status === "patch-rejected");
+  const interrupted = outcomes.filter((o) => o.status === "patch-interrupted");
   const triaged = outcomes.filter((o) => o.status === "triaged");
   const lines = outcomes.map((o) => `- ${o.verdict}`);
 
@@ -72,10 +73,11 @@ async function writeMorningReport(hours) {
 
   let opening;
   try {
+    const writer = createReportModel();
     opening = await runAgent(
-      { id: "report-writer", name: "Report writer", model: createReportModel().id, instructions: "Write the morning report opening." },
+      { id: "report-writer", name: "Report writer", model: writer.id, instructions: "Write the morning report opening." },
       `Write the morning report opening.\nREPORT_JSON: ${JSON.stringify(facts)}`,
-      { model: createReportModel() }
+      { model: writer, providers: [writer] }
     );
   } catch (cause) {
     warn("report", `the report writer could not run (${cause.message}); writing the report from the facts`);
@@ -90,6 +92,7 @@ async function writeMorningReport(hours) {
     `- Handled: ${outcomes.length}`,
     `- Ready for review: ${ready.length}`,
     `- Patches the tests or the gate rejected: ${rejected.length}`,
+    `- Tirion attempts cut short by a restart: ${interrupted.length}`,
     `- Triaged, left for a human: ${triaged.length}`,
     "",
     "## What happened, issue by issue",

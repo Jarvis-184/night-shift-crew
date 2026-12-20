@@ -566,3 +566,15 @@ Killed
 2026-12-20 20:33:06.063Z  INFO  shift      sleeping 59s until the next issue
 (node:1042) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
 (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 20:34:05.515Z  INFO  queue      picked #150 Add a GitHub Actions workflow for tests
+2026-12-20 20:34:05.527Z  INFO  labels     #150 labelled feature, P3, duplicate:128
+2026-12-20 20:34:05.531Z  INFO  tirion     #150 skipped, triage says no code change
+2026-12-20 20:34:05.538Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 20:34:05.549Z  INFO  record     #150 triaged
+2026-12-20 20:34:05.555Z  INFO  shift      sleeping 60s until the next issue
+2026-12-21T03:42:38+07:00  supervisor started for 6.5h
+2026-12-21T03:42:38+07:00  starting the crew
+2026-12-20 20:43:28.320Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:43:28.371Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 20:43:28.478Z  INFO  shift      queue is empty, idling until the shift ends
+2026-12-20 20:43:28.479Z  INFO  shift      sleeping 60s until the next issue
