@@ -245,3 +245,26 @@
 {"at":"2026-12-20T17:47:20.546Z","level":"INFO","scope":"queue","message":"picked #127 slugify does not lowercase unicode","data":{"issueId":127}}
 {"at":"2026-12-20T17:47:20.643Z","level":"INFO","scope":"labels","message":"#127 labelled bug, P2, fix:simple","data":{"issueId":127,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T17:47:22.353Z","level":"INFO","scope":"tirion","message":"#127 handing the fix to Tirion (local-small)","data":{"issueId":127}}
+{"at":"2026-12-20T17:57:40.579Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T17:57:40.633Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T17:57:40.802Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T17:57:40.812Z","level":"WARN","scope":"tirion","message":"#127 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":127,"attempts":1}}
+{"at":"2026-12-20T17:57:41.238Z","level":"WARN","scope":"tests","message":"#127 1 test(s) still failing","data":{"issueId":127,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T17:57:41.310Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:57:41.372Z","level":"INFO","scope":"record","message":"#127 triaged","data":{"issueId":127,"status":"triaged"}}
+{"at":"2026-12-20T17:57:41.385Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T17:58:40.663Z","level":"INFO","scope":"queue","message":"picked #128 Add a GitHub Actions workflow","data":{"issueId":128}}
+{"at":"2026-12-20T17:58:40.757Z","level":"INFO","scope":"labels","message":"#128 labelled feature, P3","data":{"issueId":128,"labels":["feature","P3"]}}
+{"at":"2026-12-20T17:58:40.767Z","level":"INFO","scope":"tirion","message":"#128 skipped, triage says no code change","data":{"issueId":128}}
+{"at":"2026-12-20T17:58:40.779Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:58:40.792Z","level":"INFO","scope":"record","message":"#128 triaged","data":{"issueId":128,"status":"triaged"}}
+{"at":"2026-12-20T17:58:40.797Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T18:08:01.432Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T18:08:01.472Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T18:08:01.644Z","level":"INFO","scope":"resume","message":"checkpoint is for #127, which is already done; starting the next issue","data":{"issueId":127}}
+{"at":"2026-12-20T18:08:01.855Z","level":"INFO","scope":"queue","message":"picked #129 Typo in the package description","data":{"issueId":129}}
+{"at":"2026-12-20T18:08:01.939Z","level":"INFO","scope":"labels","message":"#129 labelled bug, P2","data":{"issueId":129,"labels":["bug","P2"]}}
+{"at":"2026-12-20T18:08:01.943Z","level":"INFO","scope":"tirion","message":"#129 skipped, triage says no code change","data":{"issueId":129}}
+{"at":"2026-12-20T18:08:02.014Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T18:08:02.028Z","level":"INFO","scope":"record","message":"#129 triaged","data":{"issueId":129,"status":"triaged"}}
+{"at":"2026-12-20T18:08:02.035Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
