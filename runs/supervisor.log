@@ -479,3 +479,34 @@ Killed
 2026-12-20 19:30:49.299Z  INFO  shift      sleeping 60s until the next issue
 (node:1045) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
 (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 19:31:48.943Z  INFO  queue      picked #142 Feature: option to lowercase or keep case
+2026-12-20 19:31:48.956Z  INFO  labels     #142 labelled feature, P3
+2026-12-20 19:31:48.959Z  INFO  tirion     #142 skipped, triage says no code change
+2026-12-20 19:31:48.965Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:31:48.977Z  INFO  record     #142 triaged
+2026-12-20 19:31:48.983Z  INFO  shift      sleeping 60s until the next issue
+2026-12-21T02:40:20+07:00  supervisor started for 6.5h
+2026-12-21T02:40:20+07:00  starting the crew
+2026-12-20 19:41:11.585Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 19:41:11.629Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 19:41:11.757Z  INFO  queue      picked #143 Typo in the license header
+2026-12-20 19:41:11.848Z  INFO  labels     #143 labelled bug, P2
+2026-12-20 19:41:11.856Z  INFO  tirion     #143 skipped, triage says no code change
+2026-12-20 19:41:11.941Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:41:11.954Z  INFO  record     #143 triaged
+2026-12-20 19:41:11.963Z  INFO  shift      sleeping 60s until the next issue
+(node:1044) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 19:42:11.653Z  INFO  queue      picked #144 Add examples for common frameworks
+2026-12-20 19:42:11.663Z  INFO  labels     #144 labelled feature, P3
+2026-12-20 19:42:11.666Z  INFO  tirion     #144 skipped, triage says no code change
+2026-12-20 19:42:11.672Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 19:42:11.682Z  INFO  record     #144 triaged
+2026-12-20 19:42:11.688Z  INFO  shift      sleeping 60s until the next issue
+2026-12-21T02:50:43+07:00  supervisor started for 6.5h
+2026-12-21T02:50:43+07:00  starting the crew
+2026-12-20 19:51:30.845Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 19:51:30.895Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 19:51:31.043Z  INFO  queue      picked #145 slugify throws on symbols only
+2026-12-20 19:51:31.124Z  INFO  labels     #145 labelled bug, P2, fix:simple
+2026-12-20 19:51:34.428Z  INFO  tirion     #145 handing the fix to Tirion (local-small)

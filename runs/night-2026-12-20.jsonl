@@ -364,3 +364,28 @@
 {"at":"2026-12-20T19:30:49.273Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T19:30:49.285Z","level":"INFO","scope":"record","message":"#141 triaged","data":{"issueId":141,"status":"triaged"}}
 {"at":"2026-12-20T19:30:49.299Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:31:48.943Z","level":"INFO","scope":"queue","message":"picked #142 Feature: option to lowercase or keep case","data":{"issueId":142}}
+{"at":"2026-12-20T19:31:48.956Z","level":"INFO","scope":"labels","message":"#142 labelled feature, P3","data":{"issueId":142,"labels":["feature","P3"]}}
+{"at":"2026-12-20T19:31:48.959Z","level":"INFO","scope":"tirion","message":"#142 skipped, triage says no code change","data":{"issueId":142}}
+{"at":"2026-12-20T19:31:48.965Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:31:48.977Z","level":"INFO","scope":"record","message":"#142 triaged","data":{"issueId":142,"status":"triaged"}}
+{"at":"2026-12-20T19:31:48.983Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:41:11.585Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T19:41:11.629Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T19:41:11.757Z","level":"INFO","scope":"queue","message":"picked #143 Typo in the license header","data":{"issueId":143}}
+{"at":"2026-12-20T19:41:11.848Z","level":"INFO","scope":"labels","message":"#143 labelled bug, P2","data":{"issueId":143,"labels":["bug","P2"]}}
+{"at":"2026-12-20T19:41:11.856Z","level":"INFO","scope":"tirion","message":"#143 skipped, triage says no code change","data":{"issueId":143}}
+{"at":"2026-12-20T19:41:11.941Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:41:11.954Z","level":"INFO","scope":"record","message":"#143 triaged","data":{"issueId":143,"status":"triaged"}}
+{"at":"2026-12-20T19:41:11.963Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:42:11.653Z","level":"INFO","scope":"queue","message":"picked #144 Add examples for common frameworks","data":{"issueId":144}}
+{"at":"2026-12-20T19:42:11.663Z","level":"INFO","scope":"labels","message":"#144 labelled feature, P3","data":{"issueId":144,"labels":["feature","P3"]}}
+{"at":"2026-12-20T19:42:11.666Z","level":"INFO","scope":"tirion","message":"#144 skipped, triage says no code change","data":{"issueId":144}}
+{"at":"2026-12-20T19:42:11.672Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T19:42:11.682Z","level":"INFO","scope":"record","message":"#144 triaged","data":{"issueId":144,"status":"triaged"}}
+{"at":"2026-12-20T19:42:11.688Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T19:51:30.845Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T19:51:30.895Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T19:51:31.043Z","level":"INFO","scope":"queue","message":"picked #145 slugify throws on symbols only","data":{"issueId":145}}
+{"at":"2026-12-20T19:51:31.124Z","level":"INFO","scope":"labels","message":"#145 labelled bug, P2, fix:simple","data":{"issueId":145,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T19:51:34.428Z","level":"INFO","scope":"tirion","message":"#145 handing the fix to Tirion (local-small)","data":{"issueId":145}}
