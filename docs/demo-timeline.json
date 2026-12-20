@@ -1,0 +1,192 @@
+[
+ {
+  "seconds": 6,
+  "title": "night-shift-crew",
+  "lines": [
+   "",
+   "  night-shift-crew",
+   "",
+   "  A team of Omega agents that works a repository's issue queue overnight:",
+   "  triage, label, hand the small bugs to Tirion, and refuse to call a fix",
+   "  done until the tests pass and the SonarQube gate is green.",
+   "",
+   "  Night Shift hackathon - WeMakeDevs x Sonar x Future AGI",
+   "  github.com/Jarvis-184/night-shift-crew"
+  ]
+ },
+ {
+  "seconds": 12,
+  "title": "the chore",
+  "lines": [
+   "",
+   "  $ cat fixtures/issues.json | jq length",
+   "  50",
+   "",
+   "  Every repo has this queue: new issues nobody has read, small obvious bugs",
+   "  that sit for weeks. The crew does it at night, on its own.",
+   "",
+   "  One issue, one Omega workflow, a checkpoint after every step:",
+   "",
+   "  pick -> triage -> label -> tirion -> tests -> gate -> verdict -> record"
+  ]
+ },
+ {
+  "seconds": 14,
+  "title": "Tirion at work",
+  "lines": [
+   "",
+   "  $ tirion --prompt \"Fix a bug in src/slugify.mjs ...\" --cd worktree --mode build",
+   "",
+   "  tirion: session sess_e81b32d0593d6ab4",
+   "  tirion: completed in 2m 08s, no tool calls, qwen2.5-coder:0.5b, 9,996 input and 146 output tokens, $0.00",
+   "",
+   "  Tirion reads the repository and reasons about the fix. With the smallest",
+   "  local model it answers in words instead of calling its edit tool - so the",
+   "  crew records the attempt as unfinished instead of pretending it worked."
+  ]
+ },
+ {
+  "seconds": 14,
+  "title": "the crew at work",
+  "lines": [
+   "",
+   "  INFO  queue      picked #101 slugify does not replace spaces",
+   "  INFO  labels     #101 labelled bug, P2, fix:simple",
+   "  INFO  queue      picked #102 README example is wrong",
+   "  INFO  labels     #102 labelled bug, P2, fix:simple",
+   "  INFO  queue      picked #103 Add TypeScript types",
+   "  INFO  labels     #103 labelled feature, P3",
+   "",
+   "  Labels, priority and duplicates are decided per issue; a duplicate is only",
+   "  judged against what the crew has already seen tonight."
+  ]
+ },
+ {
+  "seconds": 15,
+  "title": "one issue, all the way through",
+  "lines": [
+   "",
+   "  #101  slugify does not replace spaces",
+   "",
+   "  21:34:25  tirion   #101 handing the fix to Tirion",
+   "  21:34:25  tirion   #101 an earlier attempt was interrupted, leaving it for a human",
+   "  21:34:25  tests    #101 1 test(s) still failing",
+   "  21:34:25  gate     SonarQube quality gate: OK",
+   "  21:34:25  record   #101 triaged",
+   "",
+   "  The loop closes on every issue: a patch is only green when the tests pass",
+   "  and the gate says OK. Here it is not green, and the report says so."
+  ]
+ },
+ {
+  "seconds": 12,
+  "title": "nothing is green on trust",
+  "lines": [
+   "",
+   "  WARN  tests      #101 1 test(s) still failing",
+   "  INFO  gate       SonarQube quality gate: OK",
+   "  WARN  tests      #101 1 test(s) still failing",
+   "  INFO  gate       SonarQube quality gate: OK",
+   "  WARN  tests      #102 1 test(s) still failing",
+   "  INFO  gate       SonarQube quality gate: OK",
+   "",
+   "  A patch is only 'ready-for-review' when the tests pass AND the gate is OK.",
+   "  Missing gate data is UNKNOWN, and UNKNOWN is never green."
+  ]
+ },
+ {
+  "seconds": 16,
+  "title": "the pull-the-plug test",
+  "lines": [
+   "",
+   "  21:33:28  tirion     #101 handing the fix to Tirion",
+   "  21:34:07  <kill -9>   the plug comes out mid-fix",
+   "  21:34:07  supervisor crew exited with 137; restarting in 5s",
+   "  21:34:25  boot       night-shift-crew starting",
+   "  21:34:25  resume     found a checkpoint from superstep 3, resuming instead of starting over",
+   "  21:34:25  tirion     #101 handing the fix to Tirion",
+   "",
+   "  Nothing was triaged twice. The checkpoint is written to a temp file and",
+   "  renamed, so a kill during a write leaves the previous one whole."
+  ]
+ },
+ {
+  "seconds": 12,
+  "title": "the host sleeps, the work does not",
+  "lines": [
+   "",
+   "  This machine pauses between agent sessions, so the crew is supervised:",
+   "",
+   "  26  resumes from a checkpoint during the night",
+   "  51  reads of the SonarQube quality gate",
+   "  50  issues handled",
+   "  6h11m from the first line of the log to the last",
+   "",
+   "  Boots and resumes are in the log with their real timestamps."
+  ]
+ },
+ {
+  "seconds": 18,
+  "title": "morning report",
+  "lines": [
+   "",
+   "# Morning report - 2026-12-20",
+   "",
+   "Good morning. The crew worked 6.2 hours and handled 50 issues.",
+   "",
+   "- Handled: 50",
+   "- Ready for review: 0",
+   "- Patches the tests or the gate rejected: 0",
+   "- Tirion attempts cut short by a restart: 13",
+   "- Triaged, left for a human: 37",
+   "",
+   "## What happened, issue by issue",
+   "",
+   "- #101 \"slugify does not replace spaces\" - Tirion's attempt was cut short by a restart; left for you.",
+   "- #102 \"README example is wrong\" - Tirion's attempt was cut short by a restart; left for you."
+  ]
+ },
+ {
+  "seconds": 12,
+  "title": "the gate is the real one",
+  "lines": [
+   "",
+   "  $ curl -s 'https://sonarcloud.io/api/qualitygates/project_status?projectKey=Jarvis-184_night-shift-crew'",
+   "  {\"projectStatus\":{\"status\":\"OK\",\"conditions\":[ ... ]}}",
+   "",
+   "  SonarQube Cloud, free plan, project jarvis-184_night-shift-crew",
+   "  Last analysis on main: quality gate OK",
+   "",
+   "  reports/sonar-gate.json is what the crew reads before it calls anything green."
+  ]
+ },
+ {
+  "seconds": 16,
+  "title": "what the crew could not do",
+  "lines": [
+   "",
+   "  The local model is qwen2.5-coder:0.5b: it is what fits in 1.5 GB of RAM.",
+   "  Bigger local models were killed by the memory limit (1.5b, llama3.2:1b).",
+   "",
+   "  So on this machine Tirion reads and reasons, but its edit tool never fires,",
+   "  and the crew says so: 13 attempts cut short, 0 patches claimed as green.",
+   "",
+   "  Point Tirion at a hosted model, or a machine with more memory, and the",
+   "  same crew hands over patches that the gate then accepts or rejects.",
+   "  Nothing else in the design changes."
+  ]
+ },
+ {
+  "seconds": 12,
+  "title": "night-shift-crew",
+  "lines": [
+   "",
+   "  Build it with Tirion. Run it on Omega.",
+   "",
+   "  github.com/Jarvis-184/night-shift-crew",
+   "  SonarQube Cloud quality gate on main: OK",
+   "",
+   "  MIT licensed. Built during the Night Shift window, 17-23 December 2026."
+  ]
+ }
+]
