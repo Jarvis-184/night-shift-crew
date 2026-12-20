@@ -34,3 +34,11 @@
 {"at":"2026-12-20T15:12:17.958Z","level":"INFO","scope":"queue","message":"picked #102 README example is wrong","data":{"issueId":102}}
 {"at":"2026-12-20T15:12:18.011Z","level":"INFO","scope":"labels","message":"#102 labelled bug, P2, fix:simple","data":{"issueId":102,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T15:12:18.341Z","level":"INFO","scope":"tirion","message":"#102 handing the fix to Tirion (local-small)","data":{"issueId":102}}
+{"at":"2026-12-20T15:22:21.244Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:22:21.267Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T15:22:21.349Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T15:22:21.359Z","level":"WARN","scope":"tirion","message":"#102 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":102,"attempts":1}}
+{"at":"2026-12-20T15:22:21.685Z","level":"WARN","scope":"tests","message":"#102 1 test(s) still failing","data":{"issueId":102,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T15:22:21.743Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:22:21.785Z","level":"INFO","scope":"record","message":"#102 triaged","data":{"issueId":102,"status":"triaged"}}
+{"at":"2026-12-20T15:22:21.795Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}

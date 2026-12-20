@@ -34,3 +34,11 @@
 2026-12-20 15:12:17.958Z  INFO  queue      picked #102 README example is wrong
 2026-12-20 15:12:18.011Z  INFO  labels     #102 labelled bug, P2, fix:simple
 2026-12-20 15:12:18.341Z  INFO  tirion     #102 handing the fix to Tirion (local-small)
+2026-12-20 15:22:21.244Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:22:21.267Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 15:22:21.349Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 15:22:21.359Z  WARN  tirion     #102 an earlier attempt was interrupted, leaving it for a human
+2026-12-20 15:22:21.685Z  WARN  tests      #102 1 test(s) still failing
+2026-12-20 15:22:21.743Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:22:21.785Z  INFO  record     #102 triaged
+2026-12-20 15:22:21.795Z  INFO  shift      sleeping 59s until the next issue
