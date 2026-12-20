@@ -81,6 +81,10 @@ reports/         the SonarQube gate snapshot
 scripts/         bootstrap, the night supervisor, the gate refresher
 ```
 
+## How a night is supervised
+
+The crew does not assume it will be left alone. `scripts/night-shift.sh` is a supervisor: it starts the crew, and if the process dies - the pull-the-plug test, a sleeping laptop, a machine that gets paused - it starts it again, and the crew resumes from its last checkpoint instead of starting the issue over. The run log records the real timestamps of all of it, boots and resumes included, so you can read exactly when the crew worked and when the host was asleep. A night in this repository is therefore a series of supervised sessions that together cover the whole night, not a claim that one process stayed up for six hours without interruption.
+
 ## Honest limits
 
 - The queue is a fixture (`fixtures/issues.json`), not a live GitHub feed, so anyone can reproduce a night without a token or a repo of their own. Swapping in `gh issue list` is one tool.

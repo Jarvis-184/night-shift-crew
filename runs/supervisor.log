@@ -12,3 +12,9 @@ Killed
 2026-12-20 14:34:25.049Z  INFO  shift      shift started: 6.5h, one issue every 13 min
 2026-12-20 14:34:25.096Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
 2026-12-20 14:34:25.808Z  INFO  tirion     #101 handing the fix to Tirion (local-small)
+2026-12-20T21:49:49+07:00  supervisor started for 6.5h
+2026-12-20T21:49:49+07:00  starting the crew
+2026-12-20 14:49:53.618Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 14:49:53.621Z  INFO  shift      shift started: 6.5h, one issue every 2 min
+2026-12-20 14:49:53.631Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 14:49:54.547Z  INFO  tirion     #101 handing the fix to Tirion (local-small)
