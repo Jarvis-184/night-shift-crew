@@ -412,3 +412,22 @@
 2026-12-20 20:12:22.050Z  INFO  gate       SonarQube quality gate: OK
 2026-12-20 20:12:22.064Z  INFO  record     #147 triaged
 2026-12-20 20:12:22.073Z  INFO  shift      sleeping 59s until the next issue
+2026-12-20 20:13:21.512Z  INFO  queue      picked #148 Docs: the API table is out of date
+2026-12-20 20:13:21.523Z  INFO  labels     #148 labelled docs, P3
+2026-12-20 20:13:21.526Z  INFO  tirion     #148 skipped, triage says no code change
+2026-12-20 20:13:21.533Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 20:13:21.543Z  INFO  record     #148 triaged
+2026-12-20 20:13:21.548Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 20:22:45.002Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:22:45.054Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 20:22:45.211Z  INFO  queue      picked #149 slugify leaves leading dashes
+2026-12-20 20:22:45.316Z  INFO  labels     #149 labelled bug, P2, fix:simple
+2026-12-20 20:22:47.216Z  INFO  tirion     #149 handing the fix to Tirion (local-small)
+2026-12-20 20:33:05.462Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 20:33:05.505Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 20:33:05.649Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 20:33:05.664Z  WARN  tirion     #149 an earlier attempt was interrupted, leaving it for a human
+2026-12-20 20:33:05.961Z  WARN  tests      #149 1 test(s) still failing
+2026-12-20 20:33:06.014Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 20:33:06.051Z  INFO  record     #149 triaged
+2026-12-20 20:33:06.063Z  INFO  shift      sleeping 59s until the next issue

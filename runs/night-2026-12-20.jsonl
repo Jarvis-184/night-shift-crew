@@ -412,3 +412,22 @@
 {"at":"2026-12-20T20:12:22.050Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T20:12:22.064Z","level":"INFO","scope":"record","message":"#147 triaged","data":{"issueId":147,"status":"triaged"}}
 {"at":"2026-12-20T20:12:22.073Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T20:13:21.512Z","level":"INFO","scope":"queue","message":"picked #148 Docs: the API table is out of date","data":{"issueId":148}}
+{"at":"2026-12-20T20:13:21.523Z","level":"INFO","scope":"labels","message":"#148 labelled docs, P3","data":{"issueId":148,"labels":["docs","P3"]}}
+{"at":"2026-12-20T20:13:21.526Z","level":"INFO","scope":"tirion","message":"#148 skipped, triage says no code change","data":{"issueId":148}}
+{"at":"2026-12-20T20:13:21.533Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T20:13:21.543Z","level":"INFO","scope":"record","message":"#148 triaged","data":{"issueId":148,"status":"triaged"}}
+{"at":"2026-12-20T20:13:21.548Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T20:22:45.002Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T20:22:45.054Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T20:22:45.211Z","level":"INFO","scope":"queue","message":"picked #149 slugify leaves leading dashes","data":{"issueId":149}}
+{"at":"2026-12-20T20:22:45.316Z","level":"INFO","scope":"labels","message":"#149 labelled bug, P2, fix:simple","data":{"issueId":149,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T20:22:47.216Z","level":"INFO","scope":"tirion","message":"#149 handing the fix to Tirion (local-small)","data":{"issueId":149}}
+{"at":"2026-12-20T20:33:05.462Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T20:33:05.505Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T20:33:05.649Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T20:33:05.664Z","level":"WARN","scope":"tirion","message":"#149 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":149,"attempts":1}}
+{"at":"2026-12-20T20:33:05.961Z","level":"WARN","scope":"tests","message":"#149 1 test(s) still failing","data":{"issueId":149,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T20:33:06.014Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T20:33:06.051Z","level":"INFO","scope":"record","message":"#149 triaged","data":{"issueId":149,"status":"triaged"}}
+{"at":"2026-12-20T20:33:06.063Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
