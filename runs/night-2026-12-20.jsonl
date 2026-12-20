@@ -3,3 +3,7 @@
 {"at":"2026-12-20T14:33:26.932Z","level":"INFO","scope":"queue","message":"picked #101 slugify does not replace spaces","data":{"issueId":101}}
 {"at":"2026-12-20T14:33:27.065Z","level":"INFO","scope":"labels","message":"#101 labelled bug, P2, fix:simple","data":{"issueId":101,"labels":["bug","P2","fix:simple"]}}
 {"at":"2026-12-20T14:33:28.186Z","level":"INFO","scope":"tirion","message":"#101 handing the fix to Tirion (local-small)","data":{"issueId":101}}
+{"at":"2026-12-20T14:34:25.029Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T14:34:25.049Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 13 min","data":{"hours":6.5,"tickSeconds":780}}
+{"at":"2026-12-20T14:34:25.096Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T14:34:25.808Z","level":"INFO","scope":"tirion","message":"#101 handing the fix to Tirion (local-small)","data":{"issueId":101}}
