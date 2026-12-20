@@ -90,3 +90,23 @@
 {"at":"2026-12-20T16:03:45.150Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T16:03:45.184Z","level":"INFO","scope":"record","message":"#108 triaged","data":{"issueId":108,"status":"triaged"}}
 {"at":"2026-12-20T16:03:45.193Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T16:04:44.730Z","level":"INFO","scope":"queue","message":"picked #109 Typos in the contributing section","data":{"issueId":109}}
+{"at":"2026-12-20T16:04:44.743Z","level":"INFO","scope":"labels","message":"#109 labelled docs, P3","data":{"issueId":109,"labels":["docs","P3"]}}
+{"at":"2026-12-20T16:04:44.748Z","level":"INFO","scope":"tirion","message":"#109 skipped, triage says no code change","data":{"issueId":109}}
+{"at":"2026-12-20T16:04:44.757Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:04:44.769Z","level":"INFO","scope":"record","message":"#109 triaged","data":{"issueId":109,"status":"triaged"}}
+{"at":"2026-12-20T16:04:44.777Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T16:14:07.215Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:14:07.255Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:14:07.476Z","level":"INFO","scope":"resume","message":"checkpoint is for #108, which is already done; starting the next issue","data":{"issueId":108}}
+{"at":"2026-12-20T16:14:07.966Z","level":"INFO","scope":"queue","message":"picked #110 slugify trims nothing","data":{"issueId":110}}
+{"at":"2026-12-20T16:14:08.078Z","level":"INFO","scope":"labels","message":"#110 labelled bug, P2, fix:simple","data":{"issueId":110,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T16:14:09.443Z","level":"INFO","scope":"tirion","message":"#110 handing the fix to Tirion (local-small)","data":{"issueId":110}}
+{"at":"2026-12-20T16:24:24.389Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:24:24.431Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:24:24.556Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T16:24:24.566Z","level":"WARN","scope":"tirion","message":"#110 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":110,"attempts":1}}
+{"at":"2026-12-20T16:24:24.876Z","level":"WARN","scope":"tests","message":"#110 1 test(s) still failing","data":{"issueId":110,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T16:24:24.928Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:24:24.966Z","level":"INFO","scope":"record","message":"#110 triaged","data":{"issueId":110,"status":"triaged"}}
+{"at":"2026-12-20T16:24:24.975Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
