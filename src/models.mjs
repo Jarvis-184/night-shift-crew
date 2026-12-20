@@ -38,11 +38,18 @@ const similarity = (a, b) => {
 // can be compared against them.
 export function triageRules(issue) {
   const text = `${issue.title} ${issue.body}`.toLowerCase();
+  // A report of wrong behaviour is a bug even when it is phrased politely:
+  // "returns X but should return Y", "spaces become dashes", "stays in the URL".
+  const bugSignal =
+    /\b(crash|throws?|exception|broken|wrong|incorrect|regression|fails?|does not|doesn't|should|expected|end(s)? up|stays?|leaves?|becomes?|missing|breaks?|instead)\b/.test(
+      text
+    );
+
   let type = "question";
-  if (/\b(crash|throws?|exception|broken|wrong|incorrect|regression|fails?|does not|doesn't)\b/.test(text)) type = "bug";
-  else if (/\b(readme|docs?|documentation|typo|example)\b/.test(text)) type = "docs";
+  if (/\b(security|vulnerab|injection|leak|xss|prototype pollution)\b/.test(text)) type = "security";
+  else if (bugSignal) type = "bug";
+  else if (/\b(readme|docs?|documentation|typos?|example)\b/.test(text)) type = "docs";
   else if (/\b(add|support|feature|would be nice|please add|option)\b/.test(text)) type = "feature";
-  else if (/\b(security|vulnerab|injection|leak|xss)\b/.test(text)) type = "security";
 
   let priority = "P3";
   if (type === "security" || /\b(data loss|corrupt|silently)\b/.test(text)) priority = "P1";

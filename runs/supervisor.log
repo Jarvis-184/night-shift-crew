@@ -74,3 +74,21 @@ Killed
 2026-12-20 15:32:38.249Z  INFO  shift      sleeping 59s until the next issue
 (node:1041) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
 (Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-20 15:33:37.578Z  INFO  queue      picked #104 How do I use this with Express?
+2026-12-20 15:33:37.586Z  INFO  labels     #104 labelled question, P3
+2026-12-20 15:33:37.588Z  INFO  tirion     #104 skipped, triage says no code change
+2026-12-20 15:33:37.593Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:33:37.601Z  INFO  record     #104 triaged
+2026-12-20 15:33:37.605Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20T22:42:13+07:00  supervisor started for 6.5h
+2026-12-20T22:42:13+07:00  starting the crew
+2026-12-20 15:43:02.170Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:43:02.227Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 15:43:02.375Z  INFO  queue      picked #105 slugify leaves punctuation in the output
+2026-12-20 15:43:02.449Z  INFO  labels     #105 labelled question, P3
+2026-12-20 15:43:02.452Z  INFO  tirion     #105 skipped, triage says no code change
+2026-12-20 15:43:02.556Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:43:02.567Z  INFO  record     #105 triaged
+2026-12-20 15:43:02.574Z  INFO  shift      sleeping 60s until the next issue
+(node:1058) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -51,3 +51,17 @@
 {"at":"2026-12-20T15:32:38.139Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T15:32:38.191Z","level":"INFO","scope":"record","message":"#103 triaged","data":{"issueId":103,"status":"triaged"}}
 {"at":"2026-12-20T15:32:38.249Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T15:33:37.578Z","level":"INFO","scope":"queue","message":"picked #104 How do I use this with Express?","data":{"issueId":104}}
+{"at":"2026-12-20T15:33:37.586Z","level":"INFO","scope":"labels","message":"#104 labelled question, P3","data":{"issueId":104,"labels":["question","P3"]}}
+{"at":"2026-12-20T15:33:37.588Z","level":"INFO","scope":"tirion","message":"#104 skipped, triage says no code change","data":{"issueId":104}}
+{"at":"2026-12-20T15:33:37.593Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:33:37.601Z","level":"INFO","scope":"record","message":"#104 triaged","data":{"issueId":104,"status":"triaged"}}
+{"at":"2026-12-20T15:33:37.605Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T15:43:02.170Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:43:02.227Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T15:43:02.375Z","level":"INFO","scope":"queue","message":"picked #105 slugify leaves punctuation in the output","data":{"issueId":105}}
+{"at":"2026-12-20T15:43:02.449Z","level":"INFO","scope":"labels","message":"#105 labelled question, P3","data":{"issueId":105,"labels":["question","P3"]}}
+{"at":"2026-12-20T15:43:02.452Z","level":"INFO","scope":"tirion","message":"#105 skipped, triage says no code change","data":{"issueId":105}}
+{"at":"2026-12-20T15:43:02.556Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:43:02.567Z","level":"INFO","scope":"record","message":"#105 triaged","data":{"issueId":105,"status":"triaged"}}
+{"at":"2026-12-20T15:43:02.574Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
