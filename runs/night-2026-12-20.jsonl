@@ -136,3 +136,29 @@
 {"at":"2026-12-20T16:45:14.782Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T16:45:14.822Z","level":"INFO","scope":"record","message":"#113 triaged","data":{"issueId":113,"status":"triaged"}}
 {"at":"2026-12-20T16:45:14.832Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T16:46:14.274Z","level":"INFO","scope":"queue","message":"picked #114 Docs: document the return value for empty input","data":{"issueId":114}}
+{"at":"2026-12-20T16:46:14.283Z","level":"INFO","scope":"labels","message":"#114 labelled docs, P3","data":{"issueId":114,"labels":["docs","P3"]}}
+{"at":"2026-12-20T16:46:14.287Z","level":"INFO","scope":"tirion","message":"#114 skipped, triage says no code change","data":{"issueId":114}}
+{"at":"2026-12-20T16:46:14.294Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:46:14.303Z","level":"INFO","scope":"record","message":"#114 triaged","data":{"issueId":114,"status":"triaged"}}
+{"at":"2026-12-20T16:46:14.309Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T16:55:28.372Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:55:28.420Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:55:28.625Z","level":"INFO","scope":"resume","message":"checkpoint is for #113, which is already done; starting the next issue","data":{"issueId":113}}
+{"at":"2026-12-20T16:55:28.855Z","level":"INFO","scope":"queue","message":"picked #115 Question about browser support","data":{"issueId":115}}
+{"at":"2026-12-20T16:55:28.944Z","level":"INFO","scope":"labels","message":"#115 labelled feature, P3","data":{"issueId":115,"labels":["feature","P3"]}}
+{"at":"2026-12-20T16:55:28.948Z","level":"INFO","scope":"tirion","message":"#115 skipped, triage says no code change","data":{"issueId":115}}
+{"at":"2026-12-20T16:55:29.021Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:55:29.037Z","level":"INFO","scope":"record","message":"#115 triaged","data":{"issueId":115,"status":"triaged"}}
+{"at":"2026-12-20T16:55:29.048Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
+{"at":"2026-12-20T16:56:28.455Z","level":"INFO","scope":"queue","message":"picked #116 slugify does not handle numbers","data":{"issueId":116}}
+{"at":"2026-12-20T16:56:28.466Z","level":"INFO","scope":"labels","message":"#116 labelled bug, P2, fix:simple","data":{"issueId":116,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T16:56:29.517Z","level":"INFO","scope":"tirion","message":"#116 handing the fix to Tirion (local-small)","data":{"issueId":116}}
+{"at":"2026-12-20T17:05:52.902Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T17:05:52.953Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T17:05:53.141Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T17:05:53.154Z","level":"WARN","scope":"tirion","message":"#116 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":116,"attempts":1}}
+{"at":"2026-12-20T17:05:53.452Z","level":"WARN","scope":"tests","message":"#116 1 test(s) still failing","data":{"issueId":116,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T17:05:53.499Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T17:05:53.540Z","level":"INFO","scope":"record","message":"#116 triaged","data":{"issueId":116,"status":"triaged"}}
+{"at":"2026-12-20T17:05:53.550Z","level":"INFO","scope":"shift","message":"sleeping 59s until the next issue"}
