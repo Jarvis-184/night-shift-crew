@@ -287,3 +287,29 @@
 2026-12-20 18:28:44.495Z  INFO  gate       SonarQube quality gate: OK
 2026-12-20 18:28:44.536Z  INFO  record     #131 triaged
 2026-12-20 18:28:44.549Z  INFO  shift      sleeping 59s until the next issue
+2026-12-20 18:29:44.038Z  INFO  queue      picked #132 Docs: add a section about the separator
+2026-12-20 18:29:44.051Z  INFO  labels     #132 labelled bug, P2
+2026-12-20 18:29:44.056Z  INFO  tirion     #132 skipped, triage says no code change
+2026-12-20 18:29:44.061Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 18:29:44.071Z  INFO  record     #132 triaged
+2026-12-20 18:29:44.077Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 18:39:12.770Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 18:39:12.828Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 18:39:13.059Z  INFO  resume     checkpoint is for #131, which is already done; starting the next issue
+2026-12-20 18:39:13.363Z  INFO  queue      picked #133 Feature: CLI for slugifying a file of titles
+2026-12-20 18:39:13.459Z  INFO  labels     #133 labelled feature, P3
+2026-12-20 18:39:13.467Z  INFO  tirion     #133 skipped, triage says no code change
+2026-12-20 18:39:13.557Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 18:39:13.589Z  INFO  record     #133 triaged
+2026-12-20 18:39:13.601Z  INFO  shift      sleeping 59s until the next issue
+2026-12-20 18:40:12.879Z  INFO  queue      picked #134 Question: does this strip emoji?
+2026-12-20 18:40:12.911Z  INFO  labels     #134 labelled bug, P2
+2026-12-20 18:40:12.917Z  INFO  tirion     #134 skipped, triage says no code change
+2026-12-20 18:40:12.935Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 18:40:12.960Z  INFO  record     #134 triaged
+2026-12-20 18:40:12.974Z  INFO  shift      sleeping 60s until the next issue
+2026-12-20 18:49:21.881Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 18:49:21.924Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 18:49:22.057Z  INFO  queue      picked #135 slugify keeps trailing spaces as dashes
+2026-12-20 18:49:22.143Z  INFO  labels     #135 labelled bug, P2, fix:simple
+2026-12-20 18:49:24.531Z  INFO  tirion     #135 handing the fix to Tirion (local-small)
