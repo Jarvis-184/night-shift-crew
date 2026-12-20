@@ -105,6 +105,16 @@ export const tirionFix = tool({
       info("tirion", `#${issueId} skipped, triage says no code change`, { issueId });
       return { issueId, attempted: false, reason: "triage says this needs a human, not a patch" };
     }
+    // A checkpoint can only be taken between steps, so a host that sleeps in the
+    // middle of a Tirion call makes the same step run again on resume. One retry
+    // per issue is enough: if the second attempt is interrupted too, the issue is
+    // recorded honestly as interrupted and the crew moves on instead of looping.
+    const attempts = (loadState().fixAttempts ?? {})[issueId] ?? 0;
+    if (attempts >= 1) {
+      warn("tirion", `#${issueId} an earlier attempt was interrupted, leaving it for a human`, { issueId, attempts });
+      return { issueId, attempted: false, interrupted: true, reason: "the previous Tirion attempt was interrupted by a restart" };
+    }
+    updateState((s) => ({ ...s, fixAttempts: { ...(s.fixAttempts ?? {}), [issueId]: attempts + 1 } }));
     const worktree = copyShop(issueId);
     // The prompt is deliberately small and concrete: the model behind Tirion may be
     // a tiny local one, and a short, unambiguous edit request is what it can act on.

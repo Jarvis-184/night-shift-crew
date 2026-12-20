@@ -12,3 +12,4 @@
 2026-12-20 14:49:53.621Z  INFO  shift      shift started: 6.5h, one issue every 2 min
 2026-12-20 14:49:53.631Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
 2026-12-20 14:49:54.547Z  INFO  tirion     #101 handing the fix to Tirion (local-small)
+2026-12-20 14:50:35.476Z  INFO  boot       night-shift-crew starting (node v22.24.0)

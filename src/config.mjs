@@ -29,7 +29,7 @@ export const config = {
   // Tirion, the coding agent the crew hands code changes to.
   tirionBin: process.env.TIRION_BIN || join(homedir(), ".local", "bin", "tirion"),
   tirionModelProfile: process.env.TIRION_MODEL_PROFILE || "local-small",
-  tirionTimeoutMs: num(process.env.TIRION_TIMEOUT_MS, 480_000),
+  tirionTimeoutMs: num(process.env.TIRION_TIMEOUT_MS, 240_000),
   // A fix is only "green" when the fixture's own tests pass and the SonarQube
   // gate of the public project says OK. Missing gate data is never green.
   sonarProjectKey: process.env.SONAR_PROJECT_KEY || ""

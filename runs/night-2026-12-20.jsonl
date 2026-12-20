@@ -12,3 +12,4 @@
 {"at":"2026-12-20T14:49:53.621Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 2 min","data":{"hours":6.5,"tickSeconds":120}}
 {"at":"2026-12-20T14:49:53.631Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
 {"at":"2026-12-20T14:49:54.547Z","level":"INFO","scope":"tirion","message":"#101 handing the fix to Tirion (local-small)","data":{"issueId":101}}
+{"at":"2026-12-20T14:50:35.476Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
