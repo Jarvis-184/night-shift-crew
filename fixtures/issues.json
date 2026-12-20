@@ -148,5 +148,105 @@
     "id": 130,
     "title": "Feature: keep the extension",
     "body": "When slugging a filename the extension is lost."
+  },
+  {
+    "id": 131,
+    "title": "slugify returns undefined for numbers",
+    "body": "slugify(42) returns undefined instead of '42'. Numbers should be slugged like text."
+  },
+  {
+    "id": 132,
+    "title": "Docs: add a section about the separator",
+    "body": "The README does not explain what separator is used between words."
+  },
+  {
+    "id": 133,
+    "title": "Feature: CLI for slugifying a file of titles",
+    "body": "A small CLI would let us slug a whole CSV of titles."
+  },
+  {
+    "id": 134,
+    "title": "Question: does this strip emoji?",
+    "body": "What happens to emoji in the input? They seem to stay."
+  },
+  {
+    "id": 135,
+    "title": "slugify keeps trailing spaces as dashes",
+    "body": "slugify('hello ') returns 'hello ' and the space ends up as a dash at the end of the URL."
+  },
+  {
+    "id": 136,
+    "title": "Add a benchmark",
+    "body": "It would be nice to know how fast this is on 10k titles."
+  },
+  {
+    "id": 137,
+    "title": "Test coverage badge is missing",
+    "body": "The README has no coverage badge."
+  },
+  {
+    "id": 138,
+    "title": "Security: unbounded input length",
+    "body": "A 10MB title makes slugify slow and blocks the event loop."
+  },
+  {
+    "id": 139,
+    "title": "Duplicate: numbers disappear",
+    "body": "Same as the issue about numbers, sorry."
+  },
+  {
+    "id": 140,
+    "title": "Question: how to slug non-latin scripts?",
+    "body": "Does slugify handle Arabic or Thai titles?"
+  },
+  {
+    "id": 141,
+    "title": "slugify does not collapse repeated dashes",
+    "body": "slugify('a  b') gives 'a  b' with the spaces untouched, and if I replace them myself I get two dashes."
+  },
+  {
+    "id": 142,
+    "title": "Feature: option to lowercase or keep case",
+    "body": "Sometimes we want to keep the original case in the slug."
+  },
+  {
+    "id": 143,
+    "title": "Typo in the license header",
+    "body": "The copyright year in LICENSE is wrong."
+  },
+  {
+    "id": 144,
+    "title": "Add examples for common frameworks",
+    "body": "Next.js, Express and Astro examples would help."
+  },
+  {
+    "id": 145,
+    "title": "slugify throws on symbols only",
+    "body": "slugify('!!!') returns '!!!' which is not a usable slug."
+  },
+  {
+    "id": 146,
+    "title": "Question: is there a TypeScript definition?",
+    "body": "Do I need @types/tiny-slug?"
+  },
+  {
+    "id": 147,
+    "title": "Feature: max length option",
+    "body": "Long titles produce very long URLs; a maxLength option would help."
+  },
+  {
+    "id": 148,
+    "title": "Docs: the API table is out of date",
+    "body": "The API table lists a function that no longer exists."
+  },
+  {
+    "id": 149,
+    "title": "slugify leaves leading dashes",
+    "body": "slugify(' hello') starts the slug with a dash."
+  },
+  {
+    "id": 150,
+    "title": "Add a GitHub Actions workflow for tests",
+    "body": "CI would catch the failing tests before they ship."
   }
 ]
