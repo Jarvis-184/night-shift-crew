@@ -65,3 +65,28 @@
 {"at":"2026-12-20T15:43:02.556Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
 {"at":"2026-12-20T15:43:02.567Z","level":"INFO","scope":"record","message":"#105 triaged","data":{"issueId":105,"status":"triaged"}}
 {"at":"2026-12-20T15:43:02.574Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T15:44:02.235Z","level":"INFO","scope":"queue","message":"picked #106 slugify does not replace spaces","data":{"issueId":106}}
+{"at":"2026-12-20T15:44:02.243Z","level":"INFO","scope":"labels","message":"#106 labelled bug, P2, duplicate:101","data":{"issueId":106,"labels":["bug","P2","duplicate:101"]}}
+{"at":"2026-12-20T15:44:02.246Z","level":"INFO","scope":"tirion","message":"#106 skipped, triage says no code change","data":{"issueId":106}}
+{"at":"2026-12-20T15:44:02.252Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:44:02.260Z","level":"INFO","scope":"record","message":"#106 triaged","data":{"issueId":106,"status":"triaged"}}
+{"at":"2026-12-20T15:44:02.264Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T15:53:21.031Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:53:21.076Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T15:53:21.260Z","level":"INFO","scope":"queue","message":"picked #107 Security: prototype pollution via input object","data":{"issueId":107}}
+{"at":"2026-12-20T15:53:21.353Z","level":"INFO","scope":"labels","message":"#107 labelled security, P1","data":{"issueId":107,"labels":["security","P1"]}}
+{"at":"2026-12-20T15:53:21.356Z","level":"INFO","scope":"tirion","message":"#107 skipped, triage says no code change","data":{"issueId":107}}
+{"at":"2026-12-20T15:53:21.462Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:53:21.472Z","level":"INFO","scope":"record","message":"#107 triaged","data":{"issueId":107,"status":"triaged"}}
+{"at":"2026-12-20T15:53:21.480Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
+{"at":"2026-12-20T15:54:21.097Z","level":"INFO","scope":"queue","message":"picked #108 Add an option to keep unicode letters","data":{"issueId":108}}
+{"at":"2026-12-20T15:54:21.118Z","level":"INFO","scope":"labels","message":"#108 labelled bug, P2, fix:simple","data":{"issueId":108,"labels":["bug","P2","fix:simple"]}}
+{"at":"2026-12-20T15:54:21.925Z","level":"INFO","scope":"tirion","message":"#108 handing the fix to Tirion (local-small)","data":{"issueId":108}}
+{"at":"2026-12-20T16:03:44.668Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T16:03:44.711Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T16:03:44.828Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T16:03:44.838Z","level":"WARN","scope":"tirion","message":"#108 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":108,"attempts":1}}
+{"at":"2026-12-20T16:03:45.106Z","level":"WARN","scope":"tests","message":"#108 1 test(s) still failing","data":{"issueId":108,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T16:03:45.150Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T16:03:45.184Z","level":"INFO","scope":"record","message":"#108 triaged","data":{"issueId":108,"status":"triaged"}}
+{"at":"2026-12-20T16:03:45.193Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}
