@@ -1,0 +1,8 @@
+{"at":"2026-12-20T14:17:12.640Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T14:17:12.722Z","level":"INFO","scope":"queue","message":"picked #101 slugify does not replace spaces","data":{"issueId":101}}
+{"at":"2026-12-20T14:17:12.863Z","level":"INFO","scope":"labels","message":"#101 labelled bug, P2, duplicate:106, fix:simple","data":{"issueId":101,"labels":["bug","P2","duplicate:106","fix:simple"]}}
+{"at":"2026-12-20T14:17:13.342Z","level":"INFO","scope":"tirion","message":"#101 handing the fix to Tirion (local-small)","data":{"issueId":101}}
+{"at":"2026-12-20T14:17:17.559Z","level":"WARN","scope":"tirion","message":"#101 exited null after 4s","data":{"issueId":101}}
+{"at":"2026-12-20T14:17:17.892Z","level":"WARN","scope":"tests","message":"#101 1 test(s) still failing","data":{"issueId":101,"failed":["test"]}}
+{"at":"2026-12-20T14:17:17.908Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: UNKNOWN","data":{"status":"UNKNOWN"}}
+{"at":"2026-12-20T14:17:17.968Z","level":"INFO","scope":"record","message":"#101 patch-rejected","data":{"issueId":101,"status":"patch-rejected"}}

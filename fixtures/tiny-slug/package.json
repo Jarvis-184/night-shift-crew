@@ -1,0 +1,10 @@
+{
+  "name": "tiny-slug",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny URL slug helper. The demo repository the night crew works on.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

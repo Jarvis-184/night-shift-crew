@@ -1,0 +1,152 @@
+[
+  {
+    "id": 101,
+    "title": "slugify does not replace spaces",
+    "body": "slugify(\"Hello World\") returns \"hello world\" but the README says it should return \"hello-world\". A slug with a space in it breaks the URL."
+  },
+  {
+    "id": 102,
+    "title": "README example is wrong",
+    "body": "The README shows slugify(\"Hello World\") returning \"hello-world\" but it does not. Either fix the code or the docs."
+  },
+  {
+    "id": 103,
+    "title": "Add TypeScript types",
+    "body": "Would be nice to have a types/index.d.ts for the package."
+  },
+  {
+    "id": 104,
+    "title": "How do I use this with Express?",
+    "body": "Question: how do I use slugify in an Express route to build pretty URLs?"
+  },
+  {
+    "id": 105,
+    "title": "slugify leaves punctuation in the output",
+    "body": "slugify(\"Hello, World!\") returns \"hello, world!\" and the comma and exclamation mark end up in the URL."
+  },
+  {
+    "id": 106,
+    "title": "slugify does not replace spaces",
+    "body": "Same as #101 - spaces stay spaces, so links with two words are broken."
+  },
+  {
+    "id": 107,
+    "title": "Security: prototype pollution via input object",
+    "body": "Passing an object with a __proto__ key looks unsafe."
+  },
+  {
+    "id": 108,
+    "title": "Add an option to keep unicode letters",
+    "body": "Feature request: an option so accented letters are kept instead of removed."
+  },
+  {
+    "id": 109,
+    "title": "Typos in the contributing section",
+    "body": "There are two typos in CONTRIBUTING.md."
+  },
+  {
+    "id": 110,
+    "title": "slugify trims nothing",
+    "body": "Leading and trailing spaces become leading and trailing dashes in the slug."
+  },
+  {
+    "id": 111,
+    "title": "Package does not work on Node 18",
+    "body": "We still run Node 18 in CI and the import fails."
+  },
+  {
+    "id": 112,
+    "title": "Add a changelog",
+    "body": "Please add a CHANGELOG.md so we can see what changed between versions."
+  },
+  {
+    "id": 113,
+    "title": "slugify should collapse repeated dashes",
+    "body": "slugify(\"a  b\") gives two dashes, one would be enough for a URL."
+  },
+  {
+    "id": 114,
+    "title": "Docs: document the return value for empty input",
+    "body": "The docs do not say what slugify(\"\") returns."
+  },
+  {
+    "id": 115,
+    "title": "Question about browser support",
+    "body": "Does this work in the browser without a bundler?"
+  },
+  {
+    "id": 116,
+    "title": "slugify does not handle numbers",
+    "body": "Numbers disappear from the slug."
+  },
+  {
+    "id": 117,
+    "title": "Add tests for uppercase input",
+    "body": "We have no test that covers an all-uppercase title."
+  },
+  {
+    "id": 118,
+    "title": "Feature: max length option",
+    "body": "A maxLength option would help with long titles."
+  },
+  {
+    "id": 119,
+    "title": "Crash when input is null",
+    "body": "slugify(null) throws instead of returning an empty string."
+  },
+  {
+    "id": 120,
+    "title": "README install command is outdated",
+    "body": "The install command in the README uses the old package name."
+  },
+  {
+    "id": 121,
+    "title": "Duplicate of the spaces bug",
+    "body": "This is the same as #101, sorry for the noise."
+  },
+  {
+    "id": 122,
+    "title": "Add a logo",
+    "body": "A small logo in the README would be nice."
+  },
+  {
+    "id": 123,
+    "title": "slugify does not strip punctuation",
+    "body": "Commas and periods stay in the slug."
+  },
+  {
+    "id": 124,
+    "title": "Support for custom separator",
+    "body": "Feature request: let the caller choose the separator character."
+  },
+  {
+    "id": 125,
+    "title": "Docs: add a migration note from v0.2",
+    "body": "People upgrading from 0.2 need to know the API did not change."
+  },
+  {
+    "id": 126,
+    "title": "Question: is this maintained?",
+    "body": "Is the project still maintained? Last release was a while ago."
+  },
+  {
+    "id": 127,
+    "title": "slugify does not lowercase unicode",
+    "body": "Upper case accented letters are not lowercased."
+  },
+  {
+    "id": 128,
+    "title": "Add a GitHub Actions workflow",
+    "body": "CI would catch the failing tests before they ship."
+  },
+  {
+    "id": 129,
+    "title": "Typo in the package description",
+    "body": "The package.json description says 'slig' instead of 'slug'."
+  },
+  {
+    "id": 130,
+    "title": "Feature: keep the extension",
+    "body": "When slugging a filename the extension is lost."
+  }
+]

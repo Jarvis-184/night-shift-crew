@@ -1,0 +1,20 @@
+{
+  "name": "night-shift-crew",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small Omega agent team that triages issues, hands fixes to Tirion, and gates every change with tests and SonarQube while you sleep.",
+  "scripts": {
+    "shift": "node src/index.mjs --shift",
+    "once": "node src/index.mjs --once",
+    "status": "node src/index.mjs --status",
+    "report": "node src/index.mjs --report",
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.8.3",
+    "@future-agi/omega-sdk": "^1.8.3",
+    "@future-agi/omega-memory": "^1.8.3"
+  }
+}
