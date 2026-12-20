@@ -13,3 +13,19 @@
 {"at":"2026-12-20T14:49:53.631Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
 {"at":"2026-12-20T14:49:54.547Z","level":"INFO","scope":"tirion","message":"#101 handing the fix to Tirion (local-small)","data":{"issueId":101}}
 {"at":"2026-12-20T14:50:35.476Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:01:35.029Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:01:35.032Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 2 min","data":{"hours":6.5,"tickSeconds":120}}
+{"at":"2026-12-20T15:01:35.056Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T15:01:35.072Z","level":"WARN","scope":"tirion","message":"#101 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":101,"attempts":1}}
+{"at":"2026-12-20T15:01:35.290Z","level":"WARN","scope":"tests","message":"#101 1 test(s) still failing","data":{"issueId":101,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T15:01:35.295Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:01:35.377Z","level":"INFO","scope":"record","message":"#101 triaged","data":{"issueId":101,"status":"triaged"}}
+{"at":"2026-12-20T15:01:35.391Z","level":"INFO","scope":"shift","message":"sleeping 120s until the next issue"}
+{"at":"2026-12-20T15:11:43.887Z","level":"INFO","scope":"boot","message":"night-shift-crew starting (node v22.24.0)"}
+{"at":"2026-12-20T15:11:43.899Z","level":"INFO","scope":"shift","message":"shift started: 6.5h, one issue every 1 min","data":{"hours":6.5,"tickSeconds":60}}
+{"at":"2026-12-20T15:11:43.969Z","level":"INFO","scope":"resume","message":"found a checkpoint from superstep 3, resuming instead of starting over","data":{"next":["fix"]}}
+{"at":"2026-12-20T15:11:43.984Z","level":"WARN","scope":"tirion","message":"#101 an earlier attempt was interrupted, leaving it for a human","data":{"issueId":101,"attempts":1}}
+{"at":"2026-12-20T15:11:44.284Z","level":"WARN","scope":"tests","message":"#101 1 test(s) still failing","data":{"issueId":101,"failed":["replaces spaces with a single dash"]}}
+{"at":"2026-12-20T15:11:44.325Z","level":"INFO","scope":"gate","message":"SonarQube quality gate: OK","data":{"status":"OK"}}
+{"at":"2026-12-20T15:11:44.382Z","level":"INFO","scope":"record","message":"#101 triaged","data":{"issueId":101,"status":"triaged"}}
+{"at":"2026-12-20T15:11:44.396Z","level":"INFO","scope":"shift","message":"sleeping 60s until the next issue"}

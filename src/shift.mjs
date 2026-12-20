@@ -30,6 +30,17 @@ export async function runOneIssue() {
   const workflow = issueWorkflow();
   const runner = createRunner({ onEvent: saver });
   const saved = loadCheckpoint();
+  // A checkpoint belongs to the issue it picked. If that issue is already in the
+  // state, the checkpoint is a leftover from a finished run: drop it and start the
+  // next issue instead of recording the same one twice.
+  const savedIssue = saved?.checkpoint?.state?.nodes?.pick?.content?.issue?.id;
+  if (saved && savedIssue !== undefined && loadState().processed.includes(savedIssue)) {
+    info("resume", `checkpoint is for #${savedIssue}, which is already done; starting the next issue`, { issueId: savedIssue });
+    clearCheckpoint();
+    const fresh = await runner.run(workflow, { input: {} });
+    clearCheckpoint();
+    return fresh;
+  }
   if (saved?.checkpoint) {
     info("resume", `found a checkpoint from superstep ${saved.checkpoint.superstep ?? 0}, resuming instead of starting over`, {
       next: saved.checkpoint.nextNodeIds

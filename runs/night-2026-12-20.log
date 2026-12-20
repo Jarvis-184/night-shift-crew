@@ -13,3 +13,19 @@
 2026-12-20 14:49:53.631Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
 2026-12-20 14:49:54.547Z  INFO  tirion     #101 handing the fix to Tirion (local-small)
 2026-12-20 14:50:35.476Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:01:35.029Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:01:35.032Z  INFO  shift      shift started: 6.5h, one issue every 2 min
+2026-12-20 15:01:35.056Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 15:01:35.072Z  WARN  tirion     #101 an earlier attempt was interrupted, leaving it for a human
+2026-12-20 15:01:35.290Z  WARN  tests      #101 1 test(s) still failing
+2026-12-20 15:01:35.295Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:01:35.377Z  INFO  record     #101 triaged
+2026-12-20 15:01:35.391Z  INFO  shift      sleeping 120s until the next issue
+2026-12-20 15:11:43.887Z  INFO  boot       night-shift-crew starting (node v22.24.0)
+2026-12-20 15:11:43.899Z  INFO  shift      shift started: 6.5h, one issue every 1 min
+2026-12-20 15:11:43.969Z  INFO  resume     found a checkpoint from superstep 3, resuming instead of starting over
+2026-12-20 15:11:43.984Z  WARN  tirion     #101 an earlier attempt was interrupted, leaving it for a human
+2026-12-20 15:11:44.284Z  WARN  tests      #101 1 test(s) still failing
+2026-12-20 15:11:44.325Z  INFO  gate       SonarQube quality gate: OK
+2026-12-20 15:11:44.382Z  INFO  record     #101 triaged
+2026-12-20 15:11:44.396Z  INFO  shift      sleeping 60s until the next issue
